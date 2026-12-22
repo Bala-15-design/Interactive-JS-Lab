@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Canteen System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Canteen Ordering System</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#variables">Variables</a>
+            <a href="#functions">Functions</a>
+            <a href="#events">Events</a>
+            <a href="#triggers">Event Triggers</a>
+            <a href="#popups">Popup Boxes</a>
+            <a href="#menu">Food Menu</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to Campus Canteen</h2>
+        <p>Explore food items and learn JavaScript concepts.</p>
+    </section>
+
+    <!-- Variables and Scope -->
+    <section id="variables">
+        <h2>JavaScript Variables and Scope</h2>
+        <button id="scopeBtn">Explore Variable Scope</button>
+        <p id="scopeResult"></p>
+    </section>
+
+    <!-- Functions -->
+    <section id="functions">
+        <h2>JavaScript Functions</h2>
+        <button id="declarationBtn">Function Declaration</button>
+        <button id="expressionBtn">Function Expression</button>
+        <button id="arrowBtn">Arrow Function</button>
+        <button id="anonymousBtn">Anonymous Function</button>
+        <button id="iifeBtn">IIFE</button>
+    </section>
+
+    <!-- Events -->
+    <section id="events">
+        <h2>JavaScript Events</h2>
+        <button id="mouseBtn">Test Mouse Events</button>
+        <input type="text" id="search" placeholder="Search food">
+        <form id="testForm">
+            <input type="text" placeholder="Enter your name" required>
+            <button type="submit">Test Form Events</button>
+        </form>
+    </section>
+
+    <!-- Event Triggers -->
+    <section id="triggers">
+        <h2>Event Triggers</h2>
+        <button id="triggerBtn">Trigger Event</button>
+        <button id="autoBtn">Auto Add to Cart</button>
+        <button id="removeListenerBtn">Remove Event Listener</button>
+        <button id="customBtn">Generate Custom Event</button>
+        <button onclick="inlineEvent()">Inline Event</button>
+    </section>
+
+    <!-- Popup Boxes -->
+    <section id="popups">
+        <h2>JavaScript Popup Boxes</h2>
+        <button id="alertBtn">Alert Box</button>
+        <button id="confirmBtn">Confirm Order</button>
+        <button id="promptBtn">Enter Customer Name</button>
+        <p id="customerName"></p>
+    </section>
+
+    <!-- Food Menu -->
+    <section id="menu">
+        <h2>Food Menu</h2>
+        <div id="foodContainer"></div>
+
+        <h2>Shopping Cart</h2>
+        <div id="cart">Items in Cart: 0</div>
+        <h3 id="bill">Total Bill: 0</h3>
+        <p id="bill"></p>
+        <button id="orderBtn">Place Order</button>
+    </section>
+
+    <footer>
+        <p>Campus Canteen Ordering System</p>
+    </footer>
+
+</body>
+</html>
