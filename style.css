@@ -11,6 +11,12 @@ header {
     text-align: center;
     padding: 20px;
 }
+#particlesjs {
+    position: fixed;
+    inset: 0;
+    z-index: 15;
+    pointer-events: none;
+}
 
 nav a {
     color: white;
@@ -106,4 +112,35 @@ footer {
     height: 150px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+.tilt-card,
+.food-card {
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+    will-change: transform;
+}
+.food-card:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#cart {
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    min-width: 200px;
+    text-align: center;
+}
+.food-card > *,
+.tilt-card > * {
+    transform: translateZ(20px);
+}
+.food-card,
+#cart {
+    backface-visibility: hidden;
 }

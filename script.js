@@ -426,4 +426,122 @@ document.getElementById("orderBtn")
     }
 
 });
+const typed = new Typed("#typewriter",{
+    strings: [
+        "good food",
+        "good mood",
+        "good vibes"
+    ],
+    typeSpeed: 80,
+    backSpeed: 40,
+    loop: true
+});
+particlesJS("particlesjs", {
+    particles: {
+        number: {
+            value: 60,
+            density: {
+                enable: true,
+                value_area: 800
+            }
+        },
 
+        color: {
+            value: "#1dc926"
+        },
+
+        shape: {
+            type: "circle"
+        },
+
+        opacity: {
+            value: 0.5
+        },
+
+        size: {
+            value: 3,
+            random: true
+        },
+
+        line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#ffffff",
+            opacity: 0.4,
+            width: 1
+        },
+
+        move: {
+            enable: true,
+            speed: 2,
+            direction: "none",
+            random: false,
+            straight: false,
+            out_mode: "out"
+        }
+    },
+
+    interactivity: {
+        detect_on: "canvas",
+
+        events: {
+            onhover: {
+                enable: true,
+                mode: "grab"
+            },
+
+            onclick: {
+                enable: true,
+                mode: "push"
+            },
+
+            resize: true
+        },
+
+        modes: {
+            grab: {
+                distance: 140,
+                line_linked: {
+                    opacity: 1
+                }
+            },
+
+            push: {
+                particles_nb: 4
+            }
+        }
+    },
+
+    retina_detect: true
+});
+
+function initializeTilt() {
+
+    if (typeof VanillaTilt === "undefined") {
+        console.error("Vanilla Tilt JS is not loaded!");
+        return;
+    }
+
+    VanillaTilt.init(
+        document.querySelectorAll(".food-card"),
+        {
+            max: 15,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.3,
+            scale: 1.03
+        }
+    );
+
+    VanillaTilt.init(
+        document.querySelectorAll(".tilt-card"),
+        {
+            max: 10,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.2
+        }
+    );
+
+}
+window.addEventListener("load", initializeTilt);
